@@ -48,5 +48,5 @@ This repository showcases my learning journey, hands-on projects, and practical 
 
 ## Contact
 
-- LinkedIn: www.linkedin.com/in/muhammad-febriadi-959807448[# Data Science Portfolio
+- LinkedIn: www.linkedin.com/in/muhammad-febriadi-959807448
 
